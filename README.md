@@ -4,6 +4,12 @@ A React Native (Expo) app that converts photos to square format before posting t
 
 When posting multiple photos on Instagram, the app crops non-square photos to fit a square frame. ISquare adds white padding to keep the full photo visible — no cropping, no stretching.
 
+## Screenshots
+
+| App UI | Before → After |
+|---|---|
+| ![App UI](samples/IMG_2610.PNG) | ![Before and after](samples/IMG_2609.PNG) |
+
 ## Features
 
 - Pick multiple photos from your device album at once
