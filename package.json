@@ -12,6 +12,7 @@
     "test": "clear && jest --verbose --collectCoverage --passWithNoTests"
   },
   "dependencies": {
+    "babel-preset-expo": "~54.0.10",
     "expo": "~54.0.33",
     "expo-file-system": "~19.0.21",
     "expo-image-manipulator": "~14.0.8",
