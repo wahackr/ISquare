@@ -78,7 +78,7 @@ npx expo prebuild
 cd ios && pod install && cd ..
 
 # 3. Open the Xcode workspace (not the .xcodeproj)
-open ios/IGap.xcworkspace
+open ios/ISquare.xcworkspace
 ```
 
 Then in Xcode:
