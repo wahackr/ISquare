@@ -30,13 +30,16 @@ When posting multiple photos on Instagram, the app crops non-square photos to fi
 assets/                         # App icon and splash screen images
 src/
   libs/
-    photoPickerUtils.js         # Album access + HEIC→JPEG conversion
-    squareUtils.js              # Square size calculation + gallery save
+    index.js                    # All lib functions: pickPhotos, processPhoto,
+                                #   saveImageToGallery, getSquareSize
   ui/
     home/
       HomeScreen.js             # Main screen UI
-      PhotoGrid.js              # 3-column preview grid
-      WebViewCompositor.js      # Hidden WebView canvas compositor
+      components/
+        PhotoGrid.js            # 3-column preview grid
+        WebViewCompositor.js    # Hidden WebView canvas compositor
+  __tests__/
+    test.unit.js                # Unit tests (16 tests, 100% line coverage)
 App.js                          # Root component
 app.json                        # Expo configuration + permissions
 ```
@@ -62,6 +65,31 @@ npx expo start --tunnel
 ```
 
 Scan the QR code with Expo Go on your device.
+
+## Deploy to iPhone (no paid Apple Developer account)
+
+You can sideload the app directly onto your personal iPhone using a free Apple ID via Xcode. The app will be valid for 7 days before needing to be re-signed.
+
+```bash
+# 1. Generate native iOS project files
+npx expo prebuild
+
+# 2. Install CocoaPods dependencies
+cd ios && pod install && cd ..
+
+# 3. Open the Xcode workspace (not the .xcodeproj)
+open ios/ISquare.xcworkspace
+```
+
+Then in Xcode:
+
+1. Select the project root in the navigator → **Signing & Capabilities** tab
+2. Under **Team**, select **Personal Team** (your Apple ID — add it in Xcode → Settings → Accounts if not listed)
+3. Change the scheme build configuration to **Release**: Product → Scheme → Edit Scheme → Run → change **Build Configuration** to `Release`
+4. Connect your iPhone, select it as the run target, and hit **Run** (▶)
+5. On your iPhone, go to **Settings → General → VPN & Device Management** and trust your developer certificate
+
+> **Note:** Free accounts are limited to 3 app IDs and 7-day certificate validity. Re-run from step 3 to re-sign when it expires.
 
 ## Dependencies
 

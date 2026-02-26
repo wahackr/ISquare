@@ -15,11 +15,11 @@
     "ios": {
       "supportsTablet": true,
       "infoPlist": {
-        "NSPhotoLibraryUsageDescription": "IGap needs access to your photo library to pick photos.",
-        "NSPhotoLibraryAddUsageDescription": "IGap needs access to save converted square photos to your gallery.",
+        "NSPhotoLibraryUsageDescription": "ISquare needs access to your photo library to pick photos.",
+        "NSPhotoLibraryAddUsageDescription": "ISquare needs access to save converted square photos to your gallery.",
         "ITSAppUsesNonExemptEncryption": false
       },
-      "bundleIdentifier": "com.wahackr.IGap"
+      "bundleIdentifier": "com.wahackr.ISquare"
     },
     "android": {
       "adaptiveIcon": {
@@ -45,14 +45,14 @@
       [
         "expo-image-picker",
         {
-          "photosPermission": "IGap needs access to your photo library to pick photos."
+          "photosPermission": "ISquare needs access to your photo library to pick photos."
         }
       ],
       [
         "expo-media-library",
         {
-          "photosPermission": "IGap needs access to your photo library to pick photos.",
-          "savePhotosPermission": "IGap needs access to save converted square photos to your gallery.",
+          "photosPermission": "ISquare needs access to your photo library to pick photos.",
+          "savePhotosPermission": "ISquare needs access to save converted square photos to your gallery.",
           "isAccessMediaLocationEnabled": true
         }
       ]
