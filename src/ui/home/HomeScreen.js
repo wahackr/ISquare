@@ -11,10 +11,9 @@ import {
   View,
 } from 'react-native';
 
-import { pickPhotos } from '../../libs/photoPickerUtils';
-import { getSquareSize, saveImageToGallery } from '../../libs/squareUtils';
-import PhotoGrid from './PhotoGrid';
-import WebViewCompositor from './WebViewCompositor';
+import { getSquareSize, pickPhotos, saveImageToGallery } from '../../libs';
+import PhotoGrid from './components/PhotoGrid';
+import WebViewCompositor from './components/WebViewCompositor';
 
 export default function HomeScreen() {
   const [photos, setPhotos] = useState([]);
